@@ -386,11 +386,13 @@ top_img: false
 
 <div class="consult-principle">
 
-<strong>一个考学周期（半年）：5432.1元</strong>
+<strong>一个考学周期（半年）：6000元。</strong>
 
-<strong>一年为两个周期，以此类推即可。</strong>
+<strong>期间无限咨询次数。一年为两个周期，以此类推即可。</strong>
 
-<strong>包养站长仅需123456789元。但提倡按需花钱。</strong>
+<strong>或4000日元/小时。</strong>
+
+<strong>包养站长仅需123456789元。但提倡按需消费。</strong>
 
 具体服务范围、双方责任以及服务时间会在开始前确认。
 
